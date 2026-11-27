@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Letter "L" for Lexicon in cream on olive background -->
+    <path
+        android:fillColor="#EDE3D8"
+        android:pathData="M32,24 L32,84 L76,84 L76,72 L44,72 L44,24 Z" />
+    <!-- Dot accent (ember/coral) -->
+    <path
+        android:fillColor="#F26B3A"
+        android:pathData="M76,80 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>
