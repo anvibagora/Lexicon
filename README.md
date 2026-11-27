@@ -1,0 +1,2 @@
+# Lexicon
+Language Enhancing App
